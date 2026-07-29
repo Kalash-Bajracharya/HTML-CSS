@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Pixelify Sans", sans-serif;
+        }
+        body{
+            height: 100vh; 
+            background-image: url(./bg.png);
+            background-position: center;
+            background-repeat: no-repeat; 
+            background-size: cover;    
+        }
+        .container0 h1{
+            height:200px ;
+            padding: 20px;
+            /* border: 1px solid black; */
+            font-weight: bold;
+            font-size: 100px;
+            animation: text 2s 1 forwards;
+            
+        }
+        .container1{
+            height: 200px;
+        }
+        .container2{
+            height: 300px;
+
+        }
+        .box{
+            opacity: 0;
+            padding: 10px;
+            height: 200px;
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            animation: entry 5s 1s forwards;
+        
+            /* animation-iteration-count: infinite;
+            animation-delay: 1s;
+            animation-direction: alternate;
+            animation-timing-function: linear; */
+        }
+        .box1{
+            height: 100px;
+            width: 100px;
+            background-color: rgb(249, 101, 47);
+            animation: bounce;
+            animation-duration: 5s;
+            animation-fill-mode: forwards;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        button{
+            padding: 8px;
+            border-radius: 8px;
+            background: rgb(249, 101, 47);
+            border: none;
+            outline: none;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+            transition: .3s;
+        }
+        button:hover{
+            transform: scale(1.05);
+            background: rgb(230,80,30);
+        }
+        @keyframes text {
+            from{opacity: 0;}
+            to{ opacity: 1;}
+            
+        }
+        @keyframes entry {
+            from{
+                transform: translate(0,0);
+                opacity: 0;
+            }
+            to{
+                transform: translate(70vw,0);
+                opacity: 1;
+            }
+        }
+        @keyframes bounce {
+            0%{
+                transform: translate(0,0); 
+                border-radius: 50%;
+            }
+            5%{
+                transform: translate(50px,200px);
+                width: 150px;
+                border-radius:  50%;
+            }
+            10%{
+                transform: translate(100px,150px);
+                width: 120px;
+                border-radius :50%; ;
+            }
+            15%{
+                transform: translate(150px,100px);
+                border-radius: 50%;
+            }
+             25%{
+                transform: translate(200px,200px);
+                border-radius: 50%;
+            }
+            30%{
+                transform: translate(250px,175px);
+                border-radius: 50%;
+            }
+            40%{
+                transform: translate(300px,200px);
+                border-radius: 50%;
+                opacity: 1;
+
+            }
+
+            80%,100%{
+                transform: translate(400px,200px);
+                border-radius: 50%;
+                opacity: 0;
+            }   
+        
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container0">
+        <h1>JOURNEY BEGINS</h1>
+    </div>
+    <div class="container1">
+    <div class="box">
+        <h1>Let's get started!!!</h1>
+        <p>Welcome to log in page</p>
+        <button>Sign-up</button>
+    </div>
+    </div>
+    <div class="container2">
+        <div class="box1">
+
+        </div>
+
+    </div>
+</body>
+</html>

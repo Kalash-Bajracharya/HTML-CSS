@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    padding: 20px;
+    height: 100vh;
+    background-image: url(sea.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    grid-auto-rows: 250px;
+    gap: 5px;
+    
+     
+}
+.box{
+    border:1px solid black;
+    border-radius: 4px;
+    transition: all 2s ease-in-out;
+    background-position: center;
+    background-size: cover;
+}
+#box1{
+    background-image: url(luffy.jpg);
+    background-repeat: no-repeat;
+   
+    grid-column: span 2;
+    grid-row: span 2;
+}
+#box2{
+    background-image: url(zoro.jpg);
+    background-repeat: no-repeat;
+   
+    grid-row: span 2;
+}
+#box3{
+    background-image: url(jimbei.jpg);
+    background-repeat: no-repeat;
+   
+}
+#box4{
+    background-image: url(sanji.jpg);
+    background-repeat: no-repeat;
+   
+    grid-column: span 2;
+    /* transition: background-position 0.4s ease; */
+}
+#box5{
+    background-image: url(nico\ robin.jpg);
+    background-repeat: no-repeat;
+   
+}
+#box6{
+    background-image: url(usop.jpg);
+    background-repeat: no-repeat;
+   
+}
+
+#box7{
+    background-image: url(broo.jpg);
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+}
+
+.box:hover{
+    /* cursor: no-drop; */
+    background-position:top ;
+    /* transform: translateY(-10px);   */
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5 ); /* Shadow */
+}
+#box2:hover{
+     background-position:left ;
+    /* transform: translateY(-10px);   */
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5 ); /* Shadow */
+}
+
+
+

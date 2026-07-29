@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    color: pink;
+}
+.container{
+    background-image: url(bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px; 
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 25vw;
+    text-align: center;   
+    box-shadow: 1px 1px 1px 1px gray;
+    padding: 16px;
+    backdrop-filter: blur(36px);
+    border-radius: 8px;
+    border: 0.5px;
+}
+.form input{
+    padding: 16px;
+    background: transparent;
+    border: 1px solid white;
+    border: none;
+    border-bottom: 1px solid white;
+    outline: none;
+}
+input::placeholder{
+    color: pink;
+}
+.form button{
+    padding: 16px;
+    border: 1px solid white;
+    border-radius: 4px ;
+   
+}
+button:hover{
+    background-color: black;
+}
+a{
+    text-decoration: none;
+    color:pink;
+}
+
+

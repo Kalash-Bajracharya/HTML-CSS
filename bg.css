@@ -1,0 +1,62 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(https://wallpaperaccess.com/full/1857434.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    background-blend-mode:multiply ;
+    color:white ;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 25vw;
+    text-align: center;
+    
+    box-shadow: 1px 1px 1px 1px #EDEDED;
+    padding: 16px;
+    /* filter: blur(2px); */
+    backdrop-filter: blur(2px);
+    border-radius: 8px;
+    border: 0.5px;
+}
+
+button{
+   padding: 12px;
+    border-radius: 8px;
+     border: white;
+}
+.form input{
+    padding: 16px;
+    background: transparent;
+    border: 1px solid white;
+    border: none;
+    border-bottom: 1px solid white;
+    outline: none;
+    
+
+}
+
+.login{
+    background-color: blue;
+    color: white;
+}
+.create{
+    /* width: 200px; */
+    background-color: greenyellow;
+    color: white;
+}
+
+input::placeholder{
+    color: white;
+}

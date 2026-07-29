@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psuedo</title>
+    <style>
+       .link:hover{
+        color: red;
+       } 
+       .link:visited{
+        color: green;
+       }
+       .link:active{
+        color: aqua;
+       }
+       ul li:first-child{
+        background-color: red;
+        color: white;
+       }
+        ul li:last-child{
+        background-color: red;
+        color: white;
+        }
+        ul li:nth-child(2n-1){
+        background-color: gray;
+        color: white;
+        }
+        h1::before{
+            content: 'before content';
+        }
+           h1::after{
+            content: 'after content';
+        }
+    </style>
+</head>
+<body>
+    <h1>these are Psuedo class</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur tempora, magnam sint molestias quas nihil dolor atque beatae odio magni aliquid illo quia. A nostrum atque explicabo doloribus, voluptatum optio!</p>
+    <a class="link" href="www.google.com">google</a>
+    <a class="link" href="www.youtube.com"> youtube</a>
+    <a class="link" href="www.gmail.com">gmail</a>
+
+    <ul>
+        <li>list item 1</li>
+        <li>list item 2</li>
+        <li>list item 3</li>
+        <li>list item 4</li>
+        <li>list item 5</li>
+        <li>list item 6</li>
+        <li>list item 7</li>
+        <li>list item 8</li>
+    </ul>
+    <ul>
+        <li>list item 1</li>
+        <li>list item 2</li>
+        <li>list item 3</li>
+        <li>list item 4</li>
+        <li>list item 5</li>
+        <li>list item 6</li>
+        <li>list item 7</li>
+        <li>list item 8</li> 
+    </ul>
+</body>
+</html>

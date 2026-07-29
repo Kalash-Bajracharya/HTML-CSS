@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Pixelify+Sans:wght@400..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+    
+    
+}
+h1{
+    animation: text 1s forwards linear ;
+    transform: all 2s ease-in-out;
+}
+@keyframes text {
+    from{
+    opacity: 0;
+    transform: translateY(100px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+nav{
+    /* position: absolute; */
+    width: 100%;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    
+}
+.home{
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+.logo, .search{
+    padding: 12px;
+}
+a{
+    color: black;
+    text-decoration: none; 
+}
+a:hover{
+    text-decoration:underline;
+    transition: 2s;
+}
+
+.search input{
+    padding: 4px;
+    background: transparent;
+    /* border: 1px solid white; */
+    border-radius: 4px;
+    border-bottom: 1px solid white;
+    outline: none;
+}
+.display{
+    padding: 20px;
+    background-image: url(./lam.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    gap: 16px;
+}
+.slogan, .intro{
+    width: 200px;
+    height: 150px;
+}
+button{
+    padding: 8px;
+    border-radius: 8px;
+    border:solid black ;
+    width: 200px;
+    color:white;
+    background-color: black;
+}
+button:hover{
+    cursor: pointer;
+    scale: 1.02;
+}
+.about{
+    padding: 50px;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 32px;
+}
+.showcase{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-auto-rows: 300px;
+    gap: 5px;
+}
+.box{
+    /* border:1px solid black; */
+    border-radius: 4px;
+    transition: all 2s ease-in-out;
+    background-position: center;
+    background-size: cover;
+}
+#box1{
+    background-image: url(./head.jpg);
+    
+}
+#box2{
+    background-image: url(./top.jpg);
+  
+}
+#box2:hover{
+    background-position: bottom;
+}
+
+#box3{
+    background-image: url(./side.jpg);
+    
+}
+#box3:hover{
+    background-position: left;
+    
+}
+#box4{
+    background-image: url(./spoiler.jpg);
+  
+}
+.description{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    
+}
+
+.configure{
+    height: 100vh;
+    padding: 50px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+.model{
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around ;
+}
+.spec{
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    align-items: flex-end;
+}
+
+.grid{
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+}
+.card{
+    width: 100%;
+    background-color: white;
+    border-radius:8px;
+    overflow: hidden;   
+    
+    
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: tranform 0.4s ease;
+   
+}
+.card:hover img{
+    transform: scale(1.05);
+}
+.card:hover{
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.content{
+    padding: 16px;
+}
+
+

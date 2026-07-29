@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&display=swap');
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Montserrat", sans-serif;
+    }
+    nav{
+            display: flex;
+            justify-content: space-between;
+            color: orangered;
+            align-items: center;
+            padding: 0px 80px;
+            height: 10vh;
+            /* border: 2px solid rgb(95, 95, 240); */
+            transition:all 2s ease-in-out;;
+    }  
+
+     .nav-items{
+            display: flex;
+            gap: 48px;
+            color: black;
+            
+    }
+    .content{
+        padding: 48px 80px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* gap: 136px; */
+        height: 90vh;
+    }
+
+    button{
+        padding: 8px 16px; 
+        border-radius:8px; 
+        color:white;
+        background-color:orangered ;
+        border:solid white;
+    }
+    .text{
+        width: 50vw;
+    }
+    .text
+   button:hover{
+    cursor: pointer;
+   }
+   .home:hover{
+    background-color: black;
+    color: white;
+   }
+   @media screen and (max-width:800px) {
+    nav{
+        display: none;
+    }
+    .content{
+        flex-direction: column-reverse;
+        height: unset;
+        padding: 10px 24px;
+
+    }
+    .text{
+        width: 100%;
+    }
+    .text h1{
+        font-size: 24px;
+    }
+    
+   }
+   /* @media(width<400px){
+    body{
+        background-color: black;
+    }
+   }
+   @media(width>700px){
+    body{
+        background-color: grey ;
+    }
+   } */
+    /* @media(min-width:425px) and (max-width:728px){
+        body{
+            background-color: aqua;
+        }
+    }
+      @media(min-width:728px) and (max-width:1024px){
+        body{
+            background-color: red;
+        }
+    }
+    @media screen and (min-width:728px) and (max-width:1024px)  {
+        body{
+
+        }
+        
+    } */
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+          <h1>Athena</h1>
+            <div class="nav-items">
+            <div class="home">Home</div>
+            <div class="home">About</div>
+            <div class="home">Services</div>
+            <div class="home">Products</div>
+            <div class="home">Contacts</div>
+            </div>   
+        </nav>
+    </header>
+    <div class="content">
+        <div class="text">
+            <h1 style="font-size:80px;" >Some Catchy Line</h1>
+            <h2 style="color:orangered ;">Line to support the catchy line</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum autem quia at ratione aut. Nobis nulla velit obcaecati exercitationem, perferendis odit unde quam illum doloribus. Asperiores vero magnam optio porro!</p>
+            <button >Get Started</button>
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmFuZG9tfGVufDB8fDB8fHww" alt="description" style="height: 450px; width: 450px; border-radius: 50%;">
+            
+        </div>
+    </div>
+</body>
+</html>

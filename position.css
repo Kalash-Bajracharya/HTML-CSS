@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Pixelify+Sans:wght@400..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "Raleway", sans-serif; */
+    font-family: "Nunito", sans-serif;
+
+}
+body{
+    background-color:#E5DEFF ;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:flex-start;
+    height: 200vh;
+    
+}
+
+.mern{
+    padding: 20px;
+    width: 400px; 
+   
+
+}
+.card_{
+    position: relative;
+    background-color: white;
+    border-radius:24px; 
+    box-shadow: 1px 1px 1px 1px rgb(192, 191, 191);
+    
+}
+.card_ img{
+    width: 100%;
+    object-fit:cover;
+}
+.content_{
+    padding: 20px;
+}
+.period,.rating{
+    display: flex;
+    justify-content: space-between;
+    font-size: smaller;
+    color: gray;
+}
+
+.time,.lesson,.account,.star{
+    display: flex;
+}
+.star{
+    color: goldenrod;
+}
+button{
+    padding: 12px;
+    border: solid white ;
+    border-radius: 8px;
+    width :100%;
+    color: white;
+    background-color: rgb(108, 108, 240);
+}
+button:hover{
+    background-color: black;
+}
+.tag{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 30px;
+    background-color:rgb(196, 196, 240); 
+    border-radius:16px;
+    font-size:small ;
+    color: gray;
+    position: absolute;
+    z-index: 5;
+    top: 5px;
+    right: 5px;
+}
+.chat{
+    width: 40px;
+    height: 40px;
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    background-color: blue;
+}

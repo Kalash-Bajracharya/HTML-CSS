@@ -1,0 +1,37 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-size: normal;
+    font-weight: normal;
+
+}
+nav{
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: rgb(148, 77, 75);
+    gap: 36px;
+}
+.home{
+    font-family: "Montserrat", sans-serif;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    background:rgb(148, 77, 75);
+}
+a:hover{
+    color: black;
+    animation: forwards;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+img{
+    width: 100vw;
+    height: 098vh;
+}
