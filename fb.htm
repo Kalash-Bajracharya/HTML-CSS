@@ -15,18 +15,20 @@
         </div>
         <div class="right">
             <div class="form">
-               <input type="text"  placeholder="Email or Phone Number">
-               <input type="password" placeholder="Password">
-               <button class="login">Log In</button>
+               <input type="text"  placeholder="Email or Phone Number" id="email">
+               <input type="password" placeholder="Password" id="password">
+               <button class="login" onclick="handleSubmit()" >Log In</button>
                <a href="#">Forgot Password?</a>
                <hr>
                <div>
-                <button class="create">create new account</button>
+                <button class="create" >create new account</button>
                </div>
             </div>
-            <p>some lines</p>
-            <input type="text">
+            <!-- <p>some lines</p>
+            <input type="text"> -->
         </div>
     </div>
+
+    <script src="./javascript/formvalidation.js"> </script>
 </body>
 </html>

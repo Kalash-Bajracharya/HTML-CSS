@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .form{
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        input, button{
+            padding: 4px;
+            border-radius: 4px;
+        }
+
+    </style>
+
+</head>
+<body>
+        <div class="form">
+            <input type="text" id="fullname" placeholder="fullname">
+            <p id="nmsg"></p>
+
+            <input type="email" id="email" placeholder="email">
+            <p id="emsg"></p>
+
+            <input type="number" id="phone" placeholder="Phone Number">
+            <p id="phmsg"></p>
+
+
+            <input type="number" id="age" placeholder="Age">
+            <p id="amsg"></p>
+
+            <input type="password" id="pw" placeholder="password">
+            <p id="pwmsg"></p>
+
+            <input type="password" id="cPw" placeholder="confirm password">
+            <p id="cpmsg"></p>
+
+            <label>Gender:</label>
+            <span> 
+                 <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+            </span>
+            <span>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            </span>
+            <span>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+            </span>
+            <p id="gmsg"></p>
+
+            <label for="city">City:</label>
+                <select id="city" name="city">
+                <option value="">Select your city</option>
+                <option value="kathmandu">Kathmandu</option>
+                <option value="pokhara">Pokhara</option>
+                <option value="lalitpur">Lalitpur</option>
+                <option value="bharatpur">Bharatpur</option>
+                <option value="biratnagar">Biratnagar</option>
+                <option value="birgunj">Birgunj</option>
+                <option value="butwal">Butwal</option>
+                <option value="dharan">Dharan</option>
+                <option value="hetauda">Hetauda</option>
+                <option value="nepalgunj">Nepalgunj</option>
+                </select>
+
+            <p id="cmsg"></p>
+
+            <button id="register" onclick="handleSubmit()">Register</button>
+        
+        </div>
+
+    <script src ="./form.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!-- Write JavaScript to display an alert when a button is clicked using the onclick event.
+Write JavaScript to change the background color of a <div> when the mouse enters it using mouseenter.
+Write JavaScript to display the text entered in an input field when the user presses a key using the keydown event.
+Write JavaScript to change the text of a paragraph when a checkbox is checked or unchecked using the change event. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>work</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        button{
+            padding: 12px;
+            border-radius: 4px;
+        }
+        #colorChange{
+            padding: 8px;
+            color:white;
+        }
+        #msg{
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="makeAlert()">Alert</button>
+
+    <div id="colorChange" onmouseenter="changeColor()">
+        <p>Surprise Surprise</p>
+    </div>
+
+    <input type="text" id="msg" placeholder="Message">
+
+    <p id="arkoText">Checkbox is unchecked</p>
+    <input type="checkbox"  id="diffMsg">
+    <script src="./domassign.js">
+
+    </script>
+</body>
+</html>

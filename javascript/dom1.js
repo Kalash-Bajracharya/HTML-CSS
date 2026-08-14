@@ -42,6 +42,45 @@ for(i=0;i<ptag.length;i++){
 ptag[i].style.color="aqua"
 }
 }
+function mode() {
+    const switchBetween = document.body;
+    const button = document.getElementById("modeBtn")
+
+    if (switchBetween.style.backgroundColor === "black") {
+        switchBetween.style.backgroundColor = "white"
+        switchBetween.style.color = "black"
+        button.innerText="Darkmode"
+    
+    } else {
+        switchBetween.style.backgroundColor = "black"
+        switchBetween.style.color = "white"
+        button.innerText="Light Mode"
+        
+    }
+}
+
+const alertbtn=document.getElementById("btn1")
+alertbtn.addEventListener("click",(event)=>{
+    console.log("event")
+    makeAlert()
+})
+
+
+const nameInput = document.getElementById('nameinput')
+nameInput.addEventListener("keypress",(event)=>{
+    console.log(event.target.value,"key is down")
+})
+
+const hide=document.getElementById("hide")
+const msg=document.getElementById("msg")
+
+hide.addEventListener('click',()=>{
+    msg.classList.toggle("hidecss")
+})
+
+
+
+
 
 
 
